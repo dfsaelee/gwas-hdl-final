@@ -1,0 +1,9 @@
+# Learning notes
+
+See [README.md](../README.md) for setup, the simulated-data assumptions, and instructions for plotting PLINK results.
+
+1. Run the example and find the deliberately planted association in the Manhattan plot.
+2. Compare the Q–Q plot with the diagonal: what happens when a few p-values are much smaller than expected under the null?
+3. Open `plots_tables/top_variant_per_chromosome.csv`. A smallest p-value exists on every chromosome even when there is no true effect.
+4. Try your own PLINK association results and consider quality control, covariates, multiple testing, and replication before interpreting them.
+
